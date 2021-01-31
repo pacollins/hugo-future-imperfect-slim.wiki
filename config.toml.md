@@ -97,13 +97,13 @@ These are parameters that are native to the *Hugo Future Imperfect Slim* theme. 
 
 <dl>
   <dt>enableCDN</dt>
-  <dd>Sets whether libraries are accessed from a CDN or locally.</dd>
+  <dd>Sets whether libraries are accessed from a CDN or locally. <i>Note:</i> If the theme selected below is not <code>default</code>, CDN will be used to load that theme file even if this is disabled.</dd>
   <dt>cssFiles and jsFiles</dt>
   <dd>Defines what CSS and JavaScript files are loaded into the theme. The variable is an array, so feel free to load multiple files, as needed. <code>default</code> loads all base theme files, including <code>add-on.css</code> and <code>add-on.js</code>.</dd>
   <dt>highlightjs</dt>
   <dd>Sets whether to utilize Highlight.js for syntax highlighting.</dd>
   <dt>highlightjsTheme</dt>
-  <dd>Defines the <a href="https://highlightjs.org/static/demo/">Highlight.js theme</a>. By default, the theme is "default." <</dd>
+  <dd>Defines the <a href="https://highlightjs.org/static/demo/">Highlight.js theme</a>. By default, the theme is "default." <i>Note:</i> If you wish to use theme files locally, you will need to download them and replace the <code>default.css</code> file.</dd>
   <dt>highlightjsLang</dt>
   <dd>Defines the extended languages to load for Highlight.js syntax highlighting. By default, the <a href="https://highlightjs.org/download/">common languages</a> are included.</dd>
   <dt>viewMorePostsLink</dt>
