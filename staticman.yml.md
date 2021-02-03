@@ -142,8 +142,8 @@ As of right now, you should specifically use [reCAPTCHA v2 Checkbox](https://dev
 
 To prevent excess branches (from comment pull requests) from piling up, please go to your project, then **Settings → Webhooks**.
 
-1. Set **Payload URL** to the endpoint set in your `config.toml`. The default is `https://<your-api>.herokuapp.com`.
-2. Add `/v1/webook` to the end of the **Payload URL**. For example, `https://staticman3.herokuapp.com/v1/webhook`.
+1. Set **Payload URL** to the endpoint set in your `config.toml`, say `https://<your-api>.herokuapp.com`.
+2. Add `/v1/webook` to the end of the **Payload URL**. For example, `https://<your-api>.herokuapp.com/v1/webhook`.
 3. Set **Content type** to **application/json**.
 4. Select **Let me select individual events.** and then select **Pull Requests**.
 5. Ensure **Active** is checked.
