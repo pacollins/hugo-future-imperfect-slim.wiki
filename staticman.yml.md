@@ -25,6 +25,8 @@ Create a GitHub apps: https://docs.github.com/en/developers/apps/creating-a-gith
 
 - Homepage URL: for display purpose only for your GitHub App page
 - Webhook URL: I tried `<your-api>/v1/webhook`.
+- Contents: **Read & Write**
+- Pull Requests: **Read & Write**
 
 Then generate a RSA keypair at the bottom of the page.  A RSA private key would be automatically downloaded.
 
