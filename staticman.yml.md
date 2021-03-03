@@ -39,6 +39,9 @@ Note: There is no need to hit the `/connect` route in Staticman v3 because we're
 ### GitLab.com
 
 1. Create a GitLab bot account and obtain a personal access token with scopes `api` and `read_repository`.
+
+    ![required scopes for GitLab bot](https://user-images.githubusercontent.com/5748535/108066590-d274b500-705f-11eb-823e-b8ba84df7c08.png)
+
 2. Add your GitLab bot account as a **developer** to your GitLab repo for your static website.  This can be done by going to your project, then **Settings → Members → Invite member**, and finally searching for your GitLab bot.
 
 Note: There is no need to hit the `/connect` route in Staticman v3 because once a GitLab account is invited to a GitLab repo, it can start committing to the GitLab repo.  Unlike GitHub, there's no need for the invited GitLab account to accept the invitation.
