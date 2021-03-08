@@ -9,7 +9,7 @@ Additionally, check [his blog](https://vincenttam.gitlab.io/) for more ways to
 contact him.
 
 <!-- TOC titleSize:2 tabSpaces:2 depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 skip:0 title:1 charForUnorderedList:* -->
-## Table of Contents
+
 * [Setting up your own Staticman API instance on Heroku](#setting-up-your-own-staticman-api-instance-on-heroku)
   * [Git Provider setup](#git-provider-setup)
     * [GitHub](#github)

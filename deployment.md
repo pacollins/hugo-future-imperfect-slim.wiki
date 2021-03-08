@@ -1,5 +1,11 @@
 Please refer to [Hosting & Deployment](https://gohugo.io/hosting-and-deployment/) for details.
 
+<!-- TOC titleSize:2 tabSpaces:2 depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 skip:0 title:1 charForUnorderedList:* -->
+
+* [GitHub Actions](#github-actions)
+* [GitLab CI/CD](#gitlab-cicd)
+<!-- /TOC -->
+
 # GitHub Actions
 
 :information_source: Note that this theme has to be built with Hugo extended, so you have to uncomment the line `extended: true` in the sample workflow.
