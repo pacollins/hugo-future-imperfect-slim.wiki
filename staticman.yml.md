@@ -8,6 +8,21 @@ contact @VincentTam on [GitHub](https://github.com/VincentTam) or [GitLab](https
 Additionally, check [his blog](https://vincenttam.gitlab.io/) for more ways to
 contact him.
 
+[<!-- TOC titleSize:2 tabSpaces:2 depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 skip:0 title:1 charForUnorderedList:* -->
+## Table of Contents
+* [Setting up your own Staticman API instance on Heroku](#setting-up-your-own-staticman-api-instance-on-heroku)
+  * [Git Provider setup](#git-provider-setup)
+    * [GitHub](#github)
+    * [GitLab.com](#gitlabcom)
+    * [Framagit](#framagit)
+  * [Config variables via Heroku's online dashboard](#config-variables-via-herokus-online-dashboard)
+* [Initiate in `config.toml`](#initiate-in-configtoml)
+* [Initiate in `staticman.yml`](#initiate-in-staticmanyml)
+* [Optional](#optional)
+  * [reCAPTCHA](#recaptcha)
+  * [Prevent Excess Branches (GitHub Only)](#prevent-excess-branches-github-only)
+<!-- /TOC -->
+
 # Setting up your own Staticman API instance on Heroku
 
 1. Open a Heroku account.
@@ -42,7 +57,7 @@ Note: There is no need to hit the `/connect` route in Staticman v3 because we're
 
 1. Create a GitLab bot account and obtain a personal access token with scopes `api` and `read_repository`.
 
-    ![required scopes for GitLab bot](https://user-images.githubusercontent.com/5748535/108066590-d274b500-705f-11eb-823e-b8ba84df7c08.png)
+    ![required scopes for GitLab bot](images/staticman/gitlabBot.png)
 
 2. Add your GitLab bot account as a **developer** to your GitLab repo for your static website.  This can be done by going to your project, then **Settings → Members → Invite member**, and finally searching for your GitLab bot.
 
@@ -65,11 +80,11 @@ Here're the necessary variables to get the instance running.
 | `GITLAB_TOKEN` | token of your GitLab bot (for v3 with a GitLab bot) |
 | `GITLAB_BASE_URL` | URL of your custom GitLab instance (for v3 with a custom GitLab instance other than GitLab.com) |
 
-![Heroku online dashboard](https://user-images.githubusercontent.com/5748535/106462435-5e021980-6496-11eb-9c60-05471c067bff.png)
+![Heroku online dashboard](images/staticman/herokuDashboard.png)
 
 To store a multi-line RSA private key, you may first input the environment variable name.  Then click the pen icon :pen: on the right in order to show a text area for editing.  A simple copy and paste would do, as shown in the screenshot below.
 
-![RSA private key setup](https://user-images.githubusercontent.com/5748535/106446480-98f95280-6480-11eb-979d-f700072c6977.png)
+![RSA private key setup](images/staticman/rsaPriv.png)
 
 To know more about the API variables, the best way is to read https://github.com/eduardoboucas/staticman/blob/master/config.js.
 
