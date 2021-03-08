@@ -288,7 +288,7 @@ These are optional parameters related to the sidebar of the site. They are recom
 	<dt>enabled</dt>
 	<dd>Sets whether to use Staticman for comments.</dd>
 	<dt>api</dt>
-	<dd>Defines link to Staticman API. Defaults to <code>staticman3.herokuapp.com</code>.</dd>
+	<dd>Defines link to Staticman API.</dd>
 	<dt>gitProvider, username, repo, & branch</dt>
 	<dd>Defines the path to post comments to.</dd>
 	<dt>siteKey & encryptedKey</dt>
