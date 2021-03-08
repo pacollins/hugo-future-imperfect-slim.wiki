@@ -17,12 +17,3 @@ on the Hugo Theme Showcase.
 - [`staticman.yml`](staticman.yml)
 
 **The documentation is currently under construction.**
-
-## License
-
-This theme is released under the
-[Creative Commons Attribution 3.0 License](https://creativecommons.org/licenses/by/3.0/).
-"[Future Imperfect](https://html5up.net/future-imperfect)" is a theme by
-[HTML5 UP](http://html5up.net) licensed under the same terms.  Please read the
-[license](https://github.com/pacollins/hugo-future-imperfect-slim/blob/master/LICENSE.md)
-for more information.
