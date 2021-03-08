@@ -15,5 +15,6 @@ on the Hugo Theme Showcase.
 
 - [`config.toml`](config.toml)
 - [`staticman.yml`](staticman.yml)
+- [deployment](deployment)
 
 **The documentation is currently under construction.**
